@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Академия продаж — демо AI-тренажёра</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">Академия продаж</span>
+      <span class="brand-sub">демо для ГК ТОЛК · прототип</span>
+    </div>
+    <nav class="roles" id="roles" aria-label="Роль">
+      <button data-role="manager">Менеджер</button>
+      <button data-role="methodist">Методист</button>
+      <button data-role="leader">Руководитель</button>
+    </nav>
+    <div class="llm" id="llm" title="Режим ответа"></div>
+  </header>
+  <div class="layout">
+    <aside class="side" id="side"></aside>
+    <main id="main" class="main"></main>
+  </div>
+  <div class="drawer" id="drawer" hidden>
+    <div class="drawer-bg" data-close></div>
+    <section class="drawer-panel" role="dialog" aria-modal="true">
+      <button class="drawer-x" data-close aria-label="Закрыть">×</button>
+      <div id="drawer-body"></div>
+    </section>
+  </div>
+  <div class="tooltip" id="tip" hidden></div>
+  <script src="bundle.js"></script>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
